@@ -1,0 +1,1 @@
+import{$t as e,Xt as t,hn as n,in as r,qn as i,vn as a}from"./index-DqfRp1x0.js";var o={class:`page-intro`},s={class:`eyebrow`},c=r({__name:`PageIntro`,props:{eyebrow:{},title:{},description:{}},setup(r){return(c,l)=>(n(),e(`section`,o,[t(`span`,s,i(r.eyebrow),1),t(`h1`,null,i(r.title),1),t(`p`,null,i(r.description),1),a(c.$slots,`default`)]))}});export{c as t};
