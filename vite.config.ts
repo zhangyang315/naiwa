@@ -9,8 +9,6 @@ import { ElementPlusResolver } from 'unplugin-vue-components/resolvers'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/naiwa/', // 👈 加在这里了，注意前后的斜杠不能少
-  
   plugins: [
     vue(),
     vueDevTools(),
